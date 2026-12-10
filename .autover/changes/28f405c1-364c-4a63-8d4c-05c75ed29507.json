@@ -1,0 +1,13 @@
+{
+  "Projects": [
+    {
+      "Name": "Amazon.AspNetCore.DataProtection.SSM",
+      "Type": "Minor",
+      "ChangelogMessages": [
+        "Updated the AWS SDK for .NET dependencies to version 4.1",
+        "Added the net11.0 target framework",
+        "Updated dependencies to address known vulnerabilities"
+      ]
+    }
+  ]
+}
