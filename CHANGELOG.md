@@ -1,3 +1,10 @@
+## Release 2026-12-11
+
+### Amazon.AspNetCore.DataProtection.SSM (4.1.0)
+* Updated the AWS SDK for .NET dependencies to version 4.1
+* Added the net11.0 target framework
+* Updated dependencies to address known vulnerabilities
+
 ## Release 2026-04-17
 
 ### Amazon.AspNetCore.DataProtection.SSM (4.0.3)
